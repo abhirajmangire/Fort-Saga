@@ -23,36 +23,7 @@ Fort-Saga/
 └── README.md
 ```
 
-## Getting Started
 
-### Prerequisites
-
-- _(list required tools, e.g. Node.js, npm/yarn, etc.)_
-
-### Installation
-
-```bash
-git clone https://github.com/abhirajmangire/Fort-Saga.git
-cd Fort-Saga/frontend
-npm install
-npm start
-```
-
-> Update the commands above to match your actual setup once finalized.
-
-## Roadmap
-
-- [ ] Add backend/API integration
-- [ ] User authentication
-- [ ] Fort database with images and details
-- [ ] Trip planning tools
-- [ ] Community post sharing feature
-
-## Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/abhirajmangire/Fort-Saga/issues).
-
-## License
 
 _(Add a license, e.g. MIT, if applicable)_
 
