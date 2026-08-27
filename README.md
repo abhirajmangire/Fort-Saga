@@ -25,7 +25,7 @@ Fort-Saga/
 
 
 
-_(Add a license, e.g. MIT, if applicable)_
+
 
 ## Author
 
